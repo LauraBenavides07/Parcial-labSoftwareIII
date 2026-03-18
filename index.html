@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Parcial: Sistema Medico Unicauca</title>
+        <link rel="stylesheet" href="/lib/style.css">
+    </head>
+    <body>
+        <main id="registro-app">
+            <h1>Asignación de pacientes</h1>
+            
+            <form id="paciente-form">
+                <input type="text" id="nombre-paciente" placeholder="Nombre del paciente...">
+                
+                <!-- Selección del médico -->
+                <select id="select-medico" required>
+                    <option value="">Seleccione un médico...</option>
+                    <option value="Dr. García">Dr. García</option>
+                    <option value="Dra. Pérez">Dra. Pérez</option>
+                    <option value="Dr. López">Dr. López</option>
+                    <option value="Dra. Benavides">Dra. Benavides</option>
+                    <option value="Dr. Gomez">Dr. Gomez</option>
+                    <option value="Dr. Hernandez">Dr. Hernandez</option>
+                </select>
+
+                <!-- Clasificación por Triaje -->
+                <select id="select-prioridad" required>
+                    <option value="">Seleccione prioridad...</option>
+                    <option value="Urgencia">Urgencia</option>
+                    <option value="Consulta General">Consulta General</option>
+                    <option value="Control">Control</option>
+                </select>
+
+                <button type="submit">Asignar paciente</button>
+            </form>
+
+            <div id="mensaje-error" class="mensaje-error"></div>
+            
+            <section id="lista-atencion">
+                <h2>Pacientes en espera</h2>
+                <div id="contenedor-tarjetas"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                </div><div class="copyright">© 2026 · Laura Benavides · Todos los derechos reservados</div>
+            </div>
+        </footer>
+        <script src="/lib/script.js"></script>
+    </body>
+</html>
