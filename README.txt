@@ -1,3 +1,3 @@
-## Parcial 1 - Laboratorio Ingeniería de Software III
+##Parcial 1 - Laboratorio Ingeniería de Software III
 
-# Laura Isabel Benavides Pito
+#Laura Isabel Benavides Pito
